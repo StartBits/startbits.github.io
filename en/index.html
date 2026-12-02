@@ -4,11 +4,29 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self'; base-uri 'self'; form-action 'none'; object-src 'none'">
-<title>StartBits</title>
+<title>StartBits — Start bit by bit.</title>
+<meta name="description" content="StartBits builds software, with a focus on C#. Its first release is SumireCraft, small building blocks for .NET MAUI.">
 <link rel="canonical" href="https://startbits.com/en/">
 <link rel="alternate" hreflang="en" href="https://startbits.com/en/">
 <link rel="alternate" hreflang="ja" href="https://startbits.com/ja/">
 <link rel="alternate" hreflang="x-default" href="https://startbits.com/en/">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#1F2A44">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="StartBits">
+<meta property="og:title" content="StartBits — Start bit by bit.">
+<meta property="og:description" content="StartBits builds software, with a focus on C#. Its first release is SumireCraft, small building blocks for .NET MAUI.">
+<meta property="og:url" content="https://startbits.com/en/">
+<meta property="og:image" content="https://startbits.com/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="StartBits — Start bit by bit.">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="ja_JP">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="/assets/fonts/outfit.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/site.css">
 <script src="/assets/lang.js" defer></script>
 </head>
@@ -26,22 +44,74 @@
       <span class="lang-switch"><span aria-current="page">EN</span> / <a href="/ja/" hreflang="ja" lang="ja" data-lang="ja">JA</a></span>
     </nav>
   </header>
+
+  <div class="hero">
+    <h1>Start<br><span class="accent">bit by bit.</span></h1>
+    <p class="tagline">Start low, <span class="accent">aim high.</span></p>
+  </div>
+
+  <figure class="wave">
+    <svg viewBox="0 0 1200 200" role="img" aria-label="The waveform for sending the letter S over a serial line. From the idle line, the orange start bit steps down, rises as an arrow, and the data bits follow.">
+      <g stroke="#34405E" stroke-width="2" stroke-dasharray="4 6">
+        <path d="M240 24 V160"/><path d="M300 24 V160"/><path d="M360 24 V160"/><path d="M420 24 V160"/><path d="M480 24 V160"/><path d="M540 24 V160"/><path d="M600 24 V160"/><path d="M660 24 V160"/><path d="M720 24 V160"/><path d="M780 24 V160"/><path d="M840 24 V160"/>
+      </g>
+      <g fill="none" stroke-width="9" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M8 60 H240" stroke="#E6EBF5"/>
+        <path d="M300 60 H420 V140 H540 V60 H600 V140 H660 V60 H720 V140 H780 V60 H1192" stroke="#E6EBF5"/>
+        <path d="M240 60 V140 H300 V42" stroke="#F28C28"/>
+      </g>
+      <polygon points="300,14 287,40 313,40" fill="#F28C28" stroke="#F28C28" stroke-width="5" stroke-linejoin="round"/>
+      <g font-family="StartBits Mono, monospace" font-size="15" fill="#A9B4CC" text-anchor="middle">
+        <text x="120" y="190">idle</text><text x="270" y="190" fill="#F28C28">start</text>
+        <text x="330" y="190">1</text><text x="390" y="190">1</text><text x="450" y="190">0</text><text x="510" y="190">0</text><text x="570" y="190">1</text><text x="630" y="190">0</text><text x="690" y="190">1</text><text x="750" y="190">0</text>
+        <text x="810" y="190">stop</text><text x="1010" y="190">'S' = 0x53</text>
+      </g>
+    </svg>
+  </figure>
 </div>
 
 <main>
-  <section id="about" class="section">
-    <p class="eyebrow">ABOUT</p>
-    <h2>About StartBits</h2>
+  <section id="about" class="section section-about">
+    <div class="card about">
+      <div class="about-main">
+        <p class="eyebrow">ABOUT</p>
+        <h2>About StartBits</h2>
+        <p>StartBits builds software, with a focus on C#.</p>
+        <p>It's still growing. Its first release is SumireCraft.</p>
+      </div>
+      <div class="about-name">
+        <p class="eyebrow">NAME</p>
+        <h3>About the name</h3>
+        <p><em>Start</em>, as in beginning. <em>Bits</em>, as in binary digits. The line above is how the letter “S” travels over a serial connection. Before any data, one step always comes first — a step down. That's the start bit.</p>
+      </div>
+    </div>
   </section>
 
   <section id="works" class="section">
     <p class="eyebrow">WORKS</p>
     <h2>Works</h2>
+    <article class="card work">
+      <div class="work-body">
+        <p class="work-group">SumireCraft — a weekend workshop</p>
+        <h3 class="work-name">SumireCraft.Maui</h3>
+        <p class="work-text">Small building blocks for .NET MAUI, published as three packages on NuGet. The name comes from <em lang="ja">sumire</em>, Japanese for violet. One violet is small, but a field of them is stunning.</p>
+      </div>
+      <div class="buttons">
+        <a class="button button-primary" href="https://github.com/StartBits/SumireCraft.Maui">GitHub</a>
+        <a class="button" href="https://www.nuget.org/profiles/StartBits">NuGet</a>
+        <a class="button" href="https://sumirecraft.startbits.com/">Docs</a>
+      </div>
+    </article>
   </section>
 
-  <section id="news" class="section">
+  <section id="news" class="section section-news">
     <p class="eyebrow">NEWS</p>
     <h2>News</h2>
+    <ul class="card news">
+      <li><time datetime="2026-11-28">2026-11-28</time><span>Launched the SumireCraft documentation site.</span></li>
+      <li><time datetime="2026-11-22">2026-11-22</time><span>Released SumireCraft.Maui 1.1.0.</span></li>
+      <li><time datetime="2026-11-03">2026-11-03</time><span>Released SumireCraft.Maui 1.0.0.</span></li>
+    </ul>
   </section>
 </main>
 

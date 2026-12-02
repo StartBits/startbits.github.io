@@ -4,11 +4,29 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self'; base-uri 'self'; form-action 'none'; object-src 'none'">
-<title>StartBits</title>
+<title>StartBits — まず一段下がって、高みへ。</title>
+<meta name="description" content="StartBits は C# を中心に、ソフトウェアの開発をしています。最初のひとつとして、SumireCraft を公開しました。">
 <link rel="canonical" href="https://startbits.com/ja/">
 <link rel="alternate" hreflang="en" href="https://startbits.com/en/">
 <link rel="alternate" hreflang="ja" href="https://startbits.com/ja/">
 <link rel="alternate" hreflang="x-default" href="https://startbits.com/en/">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#1F2A44">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="StartBits">
+<meta property="og:title" content="StartBits — まず一段下がって、高みへ。">
+<meta property="og:description" content="StartBits は C# を中心に、ソフトウェアの開発をしています。最初のひとつとして、SumireCraft を公開しました。">
+<meta property="og:url" content="https://startbits.com/ja/">
+<meta property="og:image" content="https://startbits.com/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="StartBits — Start bit by bit.">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:locale:alternate" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="/assets/fonts/outfit.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/site.css">
 <script src="/assets/lang.js" defer></script>
 </head>
@@ -26,22 +44,74 @@
       <span class="lang-switch"><span aria-current="page">JA</span> / <a href="/en/" hreflang="en" lang="en" data-lang="en">EN</a></span>
     </nav>
   </header>
+
+  <div class="hero">
+    <h1 lang="en">Start<br><span class="accent">bit by bit.</span></h1>
+    <p class="tagline">まず一段下がって、<span class="accent">高みへ。</span></p>
+  </div>
+
+  <figure class="wave">
+    <svg viewBox="0 0 1200 200" role="img" aria-label="シリアル通信で文字 S を送る波形。待ちの線から、オレンジのスタートビットで一段下がり、矢印になって上がり、データのビットが続く">
+      <g stroke="#34405E" stroke-width="2" stroke-dasharray="4 6">
+        <path d="M240 24 V160"/><path d="M300 24 V160"/><path d="M360 24 V160"/><path d="M420 24 V160"/><path d="M480 24 V160"/><path d="M540 24 V160"/><path d="M600 24 V160"/><path d="M660 24 V160"/><path d="M720 24 V160"/><path d="M780 24 V160"/><path d="M840 24 V160"/>
+      </g>
+      <g fill="none" stroke-width="9" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M8 60 H240" stroke="#E6EBF5"/>
+        <path d="M300 60 H420 V140 H540 V60 H600 V140 H660 V60 H720 V140 H780 V60 H1192" stroke="#E6EBF5"/>
+        <path d="M240 60 V140 H300 V42" stroke="#F28C28"/>
+      </g>
+      <polygon points="300,14 287,40 313,40" fill="#F28C28" stroke="#F28C28" stroke-width="5" stroke-linejoin="round"/>
+      <g font-family="StartBits Mono, monospace" font-size="15" fill="#A9B4CC" text-anchor="middle" lang="en">
+        <text x="120" y="190">idle</text><text x="270" y="190" fill="#F28C28">start</text>
+        <text x="330" y="190">1</text><text x="390" y="190">1</text><text x="450" y="190">0</text><text x="510" y="190">0</text><text x="570" y="190">1</text><text x="630" y="190">0</text><text x="690" y="190">1</text><text x="750" y="190">0</text>
+        <text x="810" y="190">stop</text><text x="1010" y="190">'S' = 0x53</text>
+      </g>
+    </svg>
+  </figure>
 </div>
 
 <main>
-  <section id="about" class="section">
-    <p class="eyebrow">ABOUT</p>
-    <h2>StartBits について</h2>
+  <section id="about" class="section section-about">
+    <div class="card about">
+      <div class="about-main">
+        <p class="eyebrow">ABOUT</p>
+        <h2>StartBits について</h2>
+        <p>C# を中心に、ソフトウェアの開発をしています。</p>
+        <p>まだ育っている途中です。最初のひとつとして、SumireCraft を公開しました。</p>
+      </div>
+      <div class="about-name">
+        <p class="eyebrow">NAME</p>
+        <h3>名前のこと</h3>
+        <p>Start は「はじめる」、Bits は「ビット」。上の線は、シリアル通信で文字「S」を送るときの形です。データの前にかならず送られる、最初の一段。それがスタートビットです。</p>
+      </div>
+    </div>
   </section>
 
   <section id="works" class="section">
     <p class="eyebrow">WORKS</p>
     <h2>作ったもの</h2>
+    <article class="card work">
+      <div class="work-body">
+        <p class="work-group">週末工房 SumireCraft</p>
+        <h3 class="work-name" lang="en">SumireCraft.Maui</h3>
+        <p class="work-text">.NET MAUI のための小さな部品集。NuGet で 3 つのパッケージを公開しています。名前は、スミレから。一輪は小さくても、群れて咲けば圧巻です。</p>
+      </div>
+      <div class="buttons" lang="en">
+        <a class="button button-primary" href="https://github.com/StartBits/SumireCraft.Maui">GitHub</a>
+        <a class="button" href="https://www.nuget.org/profiles/StartBits">NuGet</a>
+        <a class="button" href="https://sumirecraft.startbits.com/">Docs</a>
+      </div>
+    </article>
   </section>
 
-  <section id="news" class="section">
+  <section id="news" class="section section-news">
     <p class="eyebrow">NEWS</p>
     <h2>お知らせ</h2>
+    <ul class="card news">
+      <li><time datetime="2026-11-28">2026.11.28</time><span>SumireCraft のドキュメントのサイトを公開しました。</span></li>
+      <li><time datetime="2026-11-22">2026.11.22</time><span>SumireCraft.Maui 1.1.0 を公開しました。</span></li>
+      <li><time datetime="2026-11-03">2026.11.03</time><span>SumireCraft.Maui 1.0.0 を公開しました。</span></li>
+    </ul>
   </section>
 </main>
 
