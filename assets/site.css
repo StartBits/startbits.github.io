@@ -1,0 +1,128 @@
+/* StartBits — one stylesheet for /en/ and /ja/. The design is "3-A / 3-B" on the design canvas. */
+
+:root {
+  --navy: #1F2A44;
+  --orange: #F28C28;
+  --orange-text: #B4580E;  /* orange dark enough for small text on white */
+  --line: #E6EBF5;          /* light strokes and text on navy */
+  --muted-on-navy: #A9B4CC;
+  --footer-text: #C9D3EA;
+  --page: #F4F6FA;
+  --card: #FFFFFF;
+  --rule: #E2E7F0;
+  --body: #4A5468;
+  --sub: #5A6478;
+  --latin: Outfit, system-ui, sans-serif;
+  --japanese: "Zen Kaku Gothic New", "Hiragino Sans", "Yu Gothic UI", "Meiryo", sans-serif;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--page);
+  color: var(--navy);
+  font-family: var(--latin);
+  -webkit-text-size-adjust: 100%;
+}
+body:lang(ja) { font-family: var(--japanese); }
+
+a { color: var(--navy); }
+a:hover { color: var(--orange-text); }
+
+.latin { font-family: var(--latin); }
+
+/* The navy cover: header, headline, waveform */
+.cover { background: var(--navy); color: var(--line); }
+
+.site-header {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 24px 40px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  align-items: center;
+  justify-content: space-between;
+}
+.brand {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  color: var(--line);
+  text-decoration: none;
+}
+.brand:hover { color: #FFFFFF; }
+.brand-name {
+  font-family: var(--latin);
+  font-weight: 800;
+  font-size: 22px;
+  letter-spacing: -0.02em;
+}
+.site-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 28px;
+  align-items: center;
+  font-size: 15px;
+}
+.site-nav a { color: var(--line); text-decoration: none; }
+.site-nav a:hover { color: #FFFFFF; text-decoration: underline; }
+.lang-switch { font-family: var(--latin); color: var(--muted-on-navy); }
+.lang-switch [aria-current] { font-weight: 600; color: #FFFFFF; }
+.site-nav .lang-switch a { color: var(--muted-on-navy); text-decoration: underline; }
+.site-nav .lang-switch a:hover { color: #FFFFFF; }
+
+/* Sections on the light page */
+.section {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 32px 32px 64px;
+}
+.eyebrow {
+  margin: 0 0 10px;
+  font-family: var(--latin);
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  color: var(--orange-text);
+}
+.section h2 {
+  margin: 0 0 20px;
+  font-size: clamp(26px, 2.8vw, 34px);
+  font-weight: 700;
+}
+:lang(en) .section h2 {
+  font-size: clamp(28px, 3vw, 38px);
+  font-weight: 600;
+  letter-spacing: -0.01em;
+}
+
+/* Footer */
+.site-footer { background: var(--navy); color: var(--footer-text); }
+.site-footer-inner {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 40px 32px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px 32px;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 15px;
+}
+:lang(en) .site-footer-inner { font-size: 16px; }
+.site-footer a { color: #FFFFFF; }
+.site-footer a:hover { color: var(--orange); }
+
+/* Keyboard focus stays visible on both navy and white */
+a:focus-visible {
+  outline: 3px solid var(--orange);
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+
+@media (max-width: 600px) {
+  .site-header { padding: 20px 24px; }
+  .section { padding: 24px 20px 48px; }
+}
