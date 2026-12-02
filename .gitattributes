@@ -1,0 +1,15 @@
+# Normalize every text file to LF, both in the repository and in the working tree, so the
+# sources are byte-identical on Windows, macOS and Linux. This overrides core.autocrlf.
+* text=auto eol=lf
+
+*.md        text
+*.html      text
+*.css       text
+*.js        text
+*.svg       text
+*.txt       text
+*.xml       text
+
+*.png       binary
+*.ico       binary
+*.woff2     binary
