@@ -65,7 +65,7 @@ a:hover { color: var(--orange-text); }
 .accent { color: var(--orange); }
 
 /* Keyboard focus stays visible on both navy and white */
-a:focus-visible {
+a:focus-visible, summary:focus-visible {
   outline: 3px solid var(--orange);
   outline-offset: 3px;
   border-radius: 4px;
@@ -253,23 +253,23 @@ html:lang(en) .work-text { font-size: 17px; line-height: 1.7; }
 .button-primary { background: var(--navy); border-color: var(--navy); color: #FFFFFF; }
 .button-primary:hover { background: #2A3756; color: #FFFFFF; }
 
-/* News: three lines at most */
+/* News: the newest three lines, then up to seven earlier ones folded away */
 .news {
-  margin: 0;
   padding: 8px 32px;
-  list-style: none;
   font-size: 17px;
   line-height: 1.8;
 }
 html:lang(en) .news { font-size: 18px; line-height: 1.6; }
+.news ul { margin: 0; padding: 0; list-style: none; }
 .news li {
   padding: 20px 0;
-  border-bottom: 1px solid var(--rule);
   display: flex;
   flex-wrap: wrap;
   gap: 6px 28px;
 }
-.news li:last-child { border-bottom: 0; }
+.news li + li, .news details, .news details ul { border-top: 1px solid var(--rule); }
+.news summary { padding: 20px 0; color: var(--sub); cursor: pointer; }
+.news summary:hover { color: var(--orange-text); }
 .news time { flex: 0 0 110px; font-family: var(--latin); color: var(--sub); }
 html:lang(en) .news time { flex-basis: 120px; }
 .news span { flex: 1 1 280px; }
